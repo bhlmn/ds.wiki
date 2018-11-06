@@ -7,6 +7,6 @@ A cool intro will some day live here ...
 * Processing Data (ETL)
 * Cloud Computing (GCP, AWS, etc.)
 * Machine Learning
-* Deep Learning
+* [Deep Learning](https://github.com/bhlmn/ds/wiki/Deep-Learning)
 * Data Visualization
 * Data Storytelling

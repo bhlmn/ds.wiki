@@ -6,7 +6,7 @@
 
 _Note - not a comprehensive list!_
 
-* [TensorFlow](https://www.tensorflow.org/) by [Google](https://opensource.google.com/projects/tensorflow).
+* [TensorFlow](https://www.tensorflow.org/) by [Google](https://opensource.google.com/projects/tensorflow)
 * [PyTorch](https://pytorch.org/) by [Facebook](https://developers.facebook.com/blog/post/2018/05/02/announcing-pytorch-1.0-for-research-production/)
 * [CNTK](https://www.microsoft.com/en-us/cognitive-toolkit/) by [Microsoft](https://www.microsoft.com/en-us/cognitive-toolkit/)
 

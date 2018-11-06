@@ -8,5 +8,5 @@ A cool intro will some day live here ...
 * Cloud Computing (GCP, AWS, etc.)
 * Machine Learning
 * [Deep Learning](https://github.com/bhlmn/ds/wiki/Deep-Learning)
-* Data Visualization
+* [Data Visualization](https://github.com/bhlmn/ds/wiki/Data-Visualization)
 * Data Storytelling

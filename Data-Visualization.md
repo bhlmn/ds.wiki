@@ -1,5 +1,3 @@
-# Data Visualization
-
 ## Tools
 
 * Tableau
